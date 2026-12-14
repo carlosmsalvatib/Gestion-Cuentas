@@ -1,0 +1,6 @@
+{
+  "name": "Sistema Financiero y Facturación",
+  "description": "Sistema integral de gestión de clientes, facturación, cuentas por cobrar, ingresos, presupuestos, reportes en tiempo real y soporte multimoneda con roles de usuario.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
